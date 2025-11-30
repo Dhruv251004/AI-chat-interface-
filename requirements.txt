@@ -1,3 +1,2 @@
 langchain
-openai
-langchain-openai
+langchain-google-genai
